@@ -1,8 +1,8 @@
 ## Installation Path
 
-All Formula state files (contents of the subdirectory with the Formula name) should get installed to `/usr/share/susemanager/formulas/states/<formula-name>` and the contents of `metadata` (`form.yml`, `metadata.yml`, etc.) to `/usr/share/susemanager/formulas/metadata/<formula-name>`.
+All Formula `sls` files (contents of the subdirectory with the name of the Formula) should get installed to `/usr/share/susemanager/formulas/states/<formula-name>` and the contents of `metadata` (`form.yml`, `metadata.yml`, etc.) to `/usr/share/susemanager/formulas/metadata/<formula-name>`.
 
-If it should be possible to use the Formula with either standalone Salt **or** from within Uyuni / SUSE Manager please install to `/usr/share/salt-formulas/{states,metadata}` right away. To configure Salt accordingly your Formula package will need to require the `salt-formulas-configuration` virtual provides.
+If it should be possible to use the Formula with either standalone Salt **or** from within Uyuni / SUSE Manager please install to `/usr/share/salt-formulas/{states,metadata}`. To configure Salt accordingly your Formula package will need to require the `salt-formulas-configuration` virtual provides.
 
 **Important:** After SUSE Manager 3.2 EOL (in 2020) the installation path will in all cases be `/usr/share/salt-formulas/{states,metadata}/<formula-name>`.
 
